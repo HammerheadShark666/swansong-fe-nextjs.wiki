@@ -6,7 +6,7 @@ The search results page shows the results of the search.
   
 ### Code
 
-The code for the members page can be found at [App/Search](https://github.com/HammerheadShark666/swansong-fe-nextjs/tree/main/app/search)
+The code for the search results page can be found at [App/Search](https://github.com/HammerheadShark666/swansong-fe-nextjs/tree/main/app/search)
  
 
 
