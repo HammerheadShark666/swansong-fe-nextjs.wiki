@@ -6,7 +6,7 @@ The home page shows a random selection of albums.
 
 ### Code
 
-The code for home page can be found at [App/Home](https://github.com/HammerheadShark666/swansong-fe-nextjs/blob/main/app/home/page.tsx)
+The code for home page can be found at [App/Home](https://github.com/HammerheadShark666/swansong-fe-nextjs/blob/main/app/home)
 
 
 
