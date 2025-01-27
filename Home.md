@@ -6,8 +6,8 @@ The project uses nextjs client and server side components.
 
 Other libraries used are:
 
-Tailwind
-Typescript
+* Tailwind
+* Typescript
 
 The project is made up of the following areas:
  
