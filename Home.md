@@ -44,7 +44,8 @@ The pipeline workflow file can be found at [main_swansong-fe-nextjs.yml](https:/
 
 ### Completed Pipeline Workflow
 
-<img src="https://user-images.githubusercontent.com/103519731/186966525-22e3f771-7577-4f4c-adca-f5931d4a0d6c.PNG" width="700"/>
+<img src="https://github.com/user-attachments/assets/9613f19c-c50a-4d3f-ba1f-ed90ae3cc50f" width="700"/>
 
+ 
 
 
